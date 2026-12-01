@@ -72,5 +72,17 @@
     ],
     "repo": "ONLINE_FOOD_DELIVERY_ANALYSIS",
     "demo": "https://onlinefooddeliveryanalysis-ctte8xk2qdrndwyfnrula9.streamlit.app/"
+  },
+  {
+    "title": "P07 Credit Risk Workbench",
+    "category": "Credit Risk / Underwriting",
+    "description": "Commercial underwriting and credit-risk analytics workbench for an SBA 7(a) portfolio project.",
+    "skills": [
+      "Credit Risk",
+      "Commercial Underwriting",
+      "SBA 7(a)"
+    ],
+    "repo": "",
+    "demo": "https://p07-credit-workbench.vvish2010.chatgpt.site/"
   }
 ]
