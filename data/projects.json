@@ -76,13 +76,14 @@
   {
     "title": "P07 Credit Risk Workbench",
     "category": "Credit Risk / Underwriting",
-    "description": "Commercial underwriting and credit-risk analytics workbench for an SBA 7(a) portfolio project.",
+    "description": "Commercial underwriting and credit-risk analytics workbench for an SBA 7(a) portfolio project. Development is in progress; view the current phase status in the workbench.",
     "skills": [
       "Credit Risk",
       "Commercial Underwriting",
       "SBA 7(a)"
     ],
     "repo": "",
-    "demo": "https://vishal2010s.github.io/credit-workbench/"
+    "demo": "https://vishal2010s.github.io/credit-workbench/",
+    "status": "In progress"
   }
 ]
