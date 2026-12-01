@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browser-based commercial credit risk research, underwriting and audit workspace">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; worker-src 'self'; form-action 'none'; base-uri 'none'">
+<title>P07 | Credit Risk Workbench</title>
+<link rel="stylesheet" href="style.css">
+<script src="engine.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="layout">
+<aside class="sidebar">
+<a class="brand" href="#overview"><span class="brandmark" data-icon="logo"></span><span><strong>P07 Workbench</strong><small>COMMERCIAL CREDIT RISK</small></span></a>
+<nav id="nav" aria-label="Workbench"></nav>
+<div class="sidefooter"><span class="statusdot"></span><div><strong>Local workspace</strong><small>Data stays in this browser</small></div></div>
+</aside>
+<div class="workspace">
+<header class="top"><div class="crumb"><span>Portfolio projects</span><i data-icon="chevron"></i><strong>P07</strong></div><button class="btn small" data-action="export"><i data-icon="download"></i> Export audit</button></header>
+<main id="view" tabindex="-1"></main>
+</div>
+</div>
+<template id="empty"></template>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
