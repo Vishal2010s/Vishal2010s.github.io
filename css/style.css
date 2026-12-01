@@ -716,3 +716,20 @@ h1 {
   .contact-actions { max-width:100%; }
   .social-links { justify-content:flex-start; }
 }
+
+/* P07 project progress: keep the status at the right of the category. */
+.project-top-status {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  gap:8px;
+}
+.project-status {
+  color:#ffd275;
+  background:#3a2b10;
+  border:1px solid #806026;
+  border-radius:5px;
+  padding:4px 7px;
+  font-size:11px;
+  line-height:1.4;
+  white-space:nowrap;
+}
